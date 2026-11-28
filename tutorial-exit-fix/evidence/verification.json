@@ -1,0 +1,22 @@
+{
+  "base_commit": "46dd6858a60e28ba5eeb06eff0bfee0e66bf99b1",
+  "focused_tests": {
+    "passed": 3,
+    "failed": 0
+  },
+  "full_suite": {
+    "passed": 386,
+    "failed": 1,
+    "total": 387
+  },
+  "preexisting_failure": {
+    "name": "Possession.Tests.EnemyRouteW3Tests.Level02GuardsCompleteW3BehaviorChecks",
+    "reason": "Expected 5 Guards, authored scene contains 7. Reproduces with original TutorialGuide restored."
+  },
+  "browser_reproduction": "W + Space from (4,1.05,16) flies over old exit volume, falls off floor and gives black background. Same input completes after fix.",
+  "capture_method": "Temporary clearly labelled helper prepares puzzle state and position; browser keys drive real player physics. Removed from release source.",
+  "videos": {
+    "before": "exit-jump-before.mp4",
+    "after": "exit-jump-after.mp4"
+  }
+}
